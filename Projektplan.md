@@ -14,4 +14,5 @@ Die letzten beiden Phasen sind im Bezug auf das Praxisprojekt am wenigsten Relev
 
 
 <img src="https://github.com/verenaheissbach/PPWS2223GermundHeissbach/blob/main/Artefakte/PP%20WiSe%2022_23%20-%20Projektplan.jpg" width="1000">
+
 _Quelle: Eigene Darstellung in Miro_
