@@ -1,0 +1,1 @@
+Domänenmodell plus kurzer Text
