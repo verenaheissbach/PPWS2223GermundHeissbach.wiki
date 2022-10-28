@@ -1,10 +1,10 @@
 Bei der Erstellung des Projetplans wurde sich an den Prozessen des Design Thinkings gehalten. Die sechs Phasen, welche unsere Meilensteine abbilden sollen, wurden farblich gekennzeichnet:
-* 1. Phase: Blau = Understand
-* 2. Phase: Pink = Observe
-* 3. Phase: Grün = Point of View
-* 4. Phase: Gelb = Ideate
-* 5. Phase: Orange = Prototype
-* 6. Phase: Violett = Test
+* 1.Phase: Blau = Understand
+* 2.Phase: Pink = Observe
+* 3.Phase: Grün = Point of View
+* 4.Phase: Gelb = Ideate
+* 5.Phase: Orange = Prototype
+* 6.Phase: Violett = Test
 * zusätzlicher Punkt (türkis) für Dokumentations und Präsentationsarbeiten, welche z.T. paralell zu den anderen Prozessen laufen.
 
 Der Fokus des Projektes soll in den theoretischen Grundlagen liegen, weshalb die 2.Phase Ideate den größten Zeitraum zugewiesen bekommen hat.
