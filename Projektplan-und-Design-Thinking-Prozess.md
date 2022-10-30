@@ -30,5 +30,5 @@ Die letzten beiden Phasen sind im Bezug auf das Praxisprojekt am wenigsten Relev
 _Quelle: Eigene Darstellung in Miro_
 
 ***
-
+### Quellen
 Meinel, Christoph; Leifer, Larry; Plattner, Hasso (Hg.) (2011): *Design Thinking. Understand – Improve – Apply.* Berlin, Heidelberg: Springer Berlin Heidelberg (SpringerLink Bücher).
